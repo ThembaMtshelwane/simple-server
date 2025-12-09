@@ -1,0 +1,18 @@
+// tsconfig.json
+{
+  "compilerOptions": {
+    // 1. Must be high enough to support ESM features
+    "target": "ES2022",
+    // 2. CRITICAL: Tells the compiler to output Node ESM code
+    "module": "NodeNext",
+    // 3. CRITICAL: Tells the compiler how to resolve paths (needed for ./app.js)
+    "moduleResolution": "NodeNext",
+
+    // Ensure rootDir points to your source files
+    "rootDir": "./src",
+    // Other settings...
+    "esModuleInterop": true,
+    "strict": true
+  },
+  "include": ["src/**/*.ts"]
+}
